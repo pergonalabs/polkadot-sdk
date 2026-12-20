@@ -15271,7 +15271,7 @@ dependencies = [
  "substrate-state-trie-migration-rpc",
  "thousands",
  "tokio",
- "zstd 0.12.4",
+ "zstd 0.13.3",
 ]
 
 [[package]]
@@ -17247,7 +17247,7 @@ dependencies = [
  "sp-maybe-compressed-blob 11.0.0",
  "sp-runtime 49.0.0",
  "thiserror 1.0.65",
- "zstd 0.12.4",
+ "zstd 0.13.3",
 ]
 
 [[package]]
@@ -25708,7 +25708,7 @@ name = "sp-maybe-compressed-blob"
 version = "11.0.0"
 dependencies = [
  "thiserror 1.0.65",
- "zstd 0.12.4",
+ "zstd 0.13.3",
 ]
 
 [[package]]
@@ -25897,7 +25897,7 @@ dependencies = [
  "substrate-test-runtime-client",
  "tracing",
  "tuplex",
- "zstd 0.12.4",
+ "zstd 0.13.3",
 ]
 
 [[package]]

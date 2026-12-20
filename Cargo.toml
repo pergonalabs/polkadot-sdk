@@ -916,7 +916,7 @@ itertools = { version = "0.11" }
 jobserver = { version = "0.1.26" }
 jsonrpsee = { version = "0.24.11" }
 jsonrpsee-core = { version = "0.24.11" }
-k256 = { version = "0.13.4", default-features = false }
+k256 = { version = "0.14.0", default-features = false }
 kitchensink-runtime = { path = "substrate/bin/node/runtime" }
 kvdb = { version = "0.13.0" }
 kvdb-memorydb = { version = "0.13.0" }
